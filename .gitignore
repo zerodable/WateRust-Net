@@ -1,10 +1,8 @@
 # Rust build artifacts (debug, release, android)
 target/
 
-# Android build artifacts
-/android-build/.gradle/
-/android-build/**/build/
-/android-build/app/src/main/jniLibs/
+# Android build folder
+/android-build/
 *.apk
 
 # Release / GitHub installer binaries
